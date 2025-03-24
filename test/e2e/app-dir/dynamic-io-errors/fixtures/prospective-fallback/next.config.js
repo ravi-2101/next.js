@@ -3,4 +3,4 @@ module.exports = {
     dynamicIO: true,
     serverSourceMaps: true,
   },
-}
+};
