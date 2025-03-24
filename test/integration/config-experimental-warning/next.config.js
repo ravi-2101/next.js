@@ -3,4 +3,4 @@ module.exports = {
     staticGenerationRetryCount: 2,
     staticGenerationMaxConcurrency: 4,
   },
-}
+};
