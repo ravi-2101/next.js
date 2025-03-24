@@ -4,4 +4,4 @@ module.exports = {
       MY_MAGIC_VARIABLE: 'foobar',
     },
   },
-}
+};
