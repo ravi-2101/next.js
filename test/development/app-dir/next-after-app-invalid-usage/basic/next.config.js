@@ -4,4 +4,4 @@ module.exports = {
     // dynamicIO: true,
     prerenderEarlyExit: false,
   },
-}
+};
